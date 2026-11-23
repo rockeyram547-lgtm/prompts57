@@ -1,16 +1,16 @@
 {
   "verified_complete": false,
   "expected_minimum": 22000,
-  "urls_known": 30659,
-  "urls_scraped": 12,
-  "urls_still_missing": 30647,
+  "urls_known": 33648,
+  "urls_scraped": 16,
+  "urls_still_missing": 33632,
   "urls_gone_404": 0,
   "stopped_because_blocked": true,
   "block_events_this_run": 4,
   "listing_scroll_complete": false,
-  "sitemap_urls": 30648,
+  "sitemap_urls": 33622,
   "sitemap_urls_not_yet_known": 0,
-  "known_urls_not_in_sitemap": 11,
+  "known_urls_not_in_sitemap": 26,
   "enough_urls_found": true,
-  "updated": "2026-11-16T04:57:02+00:00"
+  "updated": "2026-11-23T04:52:01+00:00"
 }
